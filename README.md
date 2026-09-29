@@ -8,9 +8,9 @@ I started by trying to understand how things work, and now I build real, functio
 
 ## 🚀 About Me
 - 2 years of experience developing websites and applications with **Drupal**  .
-- Passionate about web technologies and software development  .
-- Skilled in creating efficient and maintainable code  .
-- Enjoy tackling challenging problems  .
+- Passionate about web technologies and software development  
+- Skilled in creating efficient and maintainable code  
+- Enjoy tackling challenging problems  
 
 
 ## 🌐 Socials:
