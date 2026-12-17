@@ -1,7 +1,8 @@
 ![Hi, I'm Daniel Vallejo](https://capsule-render.vercel.app/api?type=rounded&color=gradient&height=160&text=Hi%2C%20I%27m%20Daniel%20Vallejo&fontSize=40&fontColor=ffffff)
 
 <p align="right">
-  🇬🇧 English | <a href="./README.es.md">🇪🇸 Español</a>
+  🇬🇧 English |
+  <a href="https://github.com/DanielVallejo90/DanielVallejo90/blob/main/README.es.md">🇪🇸 Español</a>
 </p>
 
 **Full Stack Developer · Drupal · Data & AI**
